@@ -1,0 +1,2 @@
+# Ishaan
+Finance equity research
